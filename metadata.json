@@ -1,6 +1,0 @@
-{
-  "name": "Tagum City Fare Calculator",
-  "description": "Transparent motorcycle and tricycle fare calculator for Tagum City, Davao del Norte using real road routes and current fuel prices.",
-  "requestFramePermissions": ["geolocation"],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
